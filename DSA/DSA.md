@@ -16,3 +16,8 @@
 
 # 📚 Topics Covered:
 
+#### [[Link]](./01_Basics/) - 01_Basics
+  1. Data Structures
+  2. Complexities in Algorithms
+  3. Asymptotic Notations
+  4. Calculating Time Complexities
